@@ -1,19 +1,36 @@
-## Hello World! 👋 I'm Ido Azulay
+# Hi, I'm Ido Azulay
 
-I'm a Computer Science student at Hadassah Academic College in Jerusalem, currently enrolled in a four-year program. My journey in tech began with a keen interest in software development, which led me to explore various areas of the field.
+Computer Science graduate (B.Sc.) with hands-on experience in software development, REST APIs, relational databases, testing, and technical troubleshooting.
 
-#### 🎓 Education
-- Computer Science Student at Hadassah Academic College, Jerusalem
-- Full Stack Web Developer Bootcamp 2024 course on Udemy
+I enjoy building software applications, understanding how systems work, and solving technical problems.
 
-#### 🚀 Skills
-- **Languages:** C, C++, JavaScript, Python
-- **Web Technologies:** HTML, CSS, Node.js, Express, Sequelize, some knowledge of React
-- **Frameworks & Libraries:** SFML, React (basic)
-- **Tools:** Git, GitHub
+## Technical Skills
 
-https://ido-azulay.netlify.app/
-<!-- #### 🌟 About Me
-I'm passionate about technology and always seeking to learn and improve my skills. Whether it's exploring new frameworks or diving into complex algorithms and data structures, I enjoy the challenge and the continuous learning that comes with being in the tech field. -->
+- **Languages:** Python, JavaScript, TypeScript, SQL
+- **Frontend:** React, HTML, CSS
+- **Backend:** FastAPI, Node.js, Express.js, REST APIs
+- **Databases:** PostgreSQL, SQLite, SQLAlchemy, Sequelize
+- **Testing & Troubleshooting:** Manual Testing, API Testing, Debugging
+- **Tools:** Git, GitHub, Swagger, Browser DevTools
 
-Feel free to explore my repositories and projects. I'm always open to feedback, collaboration, and learning opportunities. Let's connect!
+## Selected Projects
+
+### Wedding RSVP Platform
+A bilingual full-stack wedding website featuring personalised invitations, token-based access, and an end-to-end RSVP workflow.
+
+**Stack:** React, TypeScript, FastAPI, PostgreSQL, SQLAlchemy
+
+### [Classified Ads Platform](https://github.com/Ido-Azulay/MyAdBoard)
+A full-stack web application featuring user authentication, CRUD operations, and administrative functionality.
+
+**Stack:** Node.js, Express.js, Sequelize, SQLite
+
+### [Business Reviews Analytics](https://github.com/Ido-Azulay/business-reviews-analytics)
+A data processing and analytics project for analysing business reviews and presenting insights through an interactive dashboard.
+
+**Stack:** Python, DuckDB, SQLite, Streamlit
+
+## Connect with Me
+
+- [Portfolio](https://ido-azulay.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/idoazulay/)
